@@ -1,0 +1,8 @@
+<!-- Copyright (C) 2026 weebz-slayer. GNU GPL v2, see LICENSE. -->
+<Bindings>
+  <Binding name="PUPPETMASTER_TOGGLE" header="PUPPETMASTER">Puppetmaster.Toggle()</Binding>
+  <Binding name="PUPPETMASTER_ATTACK">Puppetmaster.Order("do attack my target", "Attack")</Binding>
+  <Binding name="PUPPETMASTER_FOLLOW">Puppetmaster.Order("follow", "Follow")</Binding>
+  <Binding name="PUPPETMASTER_STAY">Puppetmaster.Order("stay", "Stay")</Binding>
+  <Binding name="PUPPETMASTER_FLEE">Puppetmaster.Order("flee", "Flee")</Binding>
+</Bindings>

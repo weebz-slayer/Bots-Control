@@ -1,0 +1,25 @@
+## Interface: 30300
+## Title: |cffffd100Puppetmaster|r
+## Notes: Control panel for AzerothCore mod-playerbots. /puppet
+## Version: 1.0.0
+## Author: weebz-slayer
+## X-Date: 2026
+## X-License: GNU GPL v2
+## SavedVariables: PuppetmasterDB
+
+Core.lua
+Data\Items.lua
+Data\Graveyards.lua
+Strategies.lua
+Bots.lua
+UI.lua
+Frame.lua
+PageRoster.lua
+PageBot.lua
+PageOrders.lua
+PagePvP.lua
+PageRecruit.lua
+PageRaid.lua
+PageQuests.lua
+PageSettings.lua
+PageGM.lua
